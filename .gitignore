@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Project data artifacts
+data/
+models/
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+
+# IDE specific
+.vscode/
+.idea/

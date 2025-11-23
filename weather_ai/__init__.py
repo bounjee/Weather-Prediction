@@ -1,0 +1,3 @@
+"""
+Weather AI package initialization.
+"""
