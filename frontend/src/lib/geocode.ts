@@ -15,7 +15,7 @@ const CITY_DIRECTORY: Record<string, GeocodeResult> = PRESET_CITIES.reduce<Recor
   (acc, city) => {
     acc[city.key] = city;
     acc[city.label.toLowerCase()] = city;
-    return acc;AudioParamMap
+    return acc;
   },
   {},
 );

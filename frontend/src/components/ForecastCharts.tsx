@@ -52,8 +52,8 @@ export function ForecastCharts({ predictions }: ForecastChartsProps) {
     <div className="space-y-8">
       <section className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
         <div className="flex items-center justify-between gap-4">
-          <h3 className="text-lg font-semibold text-slate-900">Temperature Outlook</h3>
-          <p className="text-sm text-slate-500">Hourly forecast</p>
+          <h3 className="text-lg font-semibold text-slate-900">Sıcaklık görünümü</h3>
+          <p className="text-sm text-slate-500">Saatlik tahmin</p>
         </div>
         <div className="mt-4 h-80">
           <ResponsiveContainer width="100%" height="100%">
@@ -72,7 +72,7 @@ export function ForecastCharts({ predictions }: ForecastChartsProps) {
                 type="monotone"
                 dataKey="temp"
                 name="Temperature"
-                stroke="#2563eb"
+                stroke="#2f9e44"
                 strokeWidth={2}
                 dot={false}
                 yAxisId="temperature"
@@ -85,8 +85,8 @@ export function ForecastCharts({ predictions }: ForecastChartsProps) {
       {hasRainProb && (
         <section className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
           <div className="flex items-center justify-between gap-4">
-            <h3 className="text-lg font-semibold text-slate-900">Rain Probability</h3>
-            <p className="text-sm text-slate-500">Next {predictions.length} hours</p>
+            <h3 className="text-lg font-semibold text-slate-900">Yağış olasılığı</h3>
+            <p className="text-sm text-slate-500">Önümüzdeki {predictions.length} saat</p>
           </div>
           <div className="mt-4 h-64">
             <ResponsiveContainer width="100%" height="100%">
@@ -101,7 +101,7 @@ export function ForecastCharts({ predictions }: ForecastChartsProps) {
                   stroke="#475569"
                 />
                 <Tooltip formatter={formatRainTooltip} labelFormatter={(label) => label} />
-                <Bar dataKey="rainPercent" name="Rain probability" fill="#38bdf8" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="rainPercent" name="Rain probability" fill="#2dd4bf" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>

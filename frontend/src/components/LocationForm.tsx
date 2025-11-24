@@ -58,9 +58,10 @@ export function LocationForm({ onSubmit, loading = false, defaultHours }: Locati
   return (
     <form onSubmit={handleSubmit} className="space-y-6 rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
       <div>
-        <h2 className="text-xl font-semibold text-slate-900">Location</h2>
+        <h2 className="text-xl font-semibold text-slate-900">Konum seç</h2>
         <p className="mt-1 text-sm text-slate-500">
-          Choose Istanbul, Gaziantep, or Ankara. Adjust coordinates manually if needed.
+          İstanbul, Gaziantep veya Ankara için hazır; gerekirse koordinatı elle gir. Tarla tahmini bu noktaya göre
+          hesaplanır.
         </p>
       </div>
 
